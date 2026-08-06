@@ -45,7 +45,7 @@ BSc (Hons) Information Technology
 
 🏫 ICET INSTITUTE
 
-CMD Course
+ICM Course
 📘 Additional IT Skill Development
 
 </td> </tr> </table>
